@@ -1,5 +1,14 @@
-# xiaohongshu-media-guide
-小红书视频笔记、图片和实况图解析接入指南
+# 多平台图文、图集与实况图解析指南
+
+面向需要展示视频、图片和实况片段的客户端。涵盖小红书、抖音、快手、微博等来源。
+
+| 返回数据 | 展示方式 |
+| --- | --- |
+| `image_list` 中的字符串 | 作为静态图片地址显示。 |
+| 带 `url` 的对象 | 用 `url` 显示图片。 |
+| 同时带 `live_photo_url` 的对象 | 保留静态图与实况片段的配对。 |
+
+[项目首页](https://github.com/luzacao88-sudo/video_analysis) · [API 文档](https://video.zacao.top/docs)
 
 <!-- daily-article:start -->
 ## 最新文章
