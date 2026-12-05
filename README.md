@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-02 · 抖音快手去水印 API 怎么选？自己下、找工具、用 video.zacao.top 三列对比](articles/2026-12-02.md)
+- [2026-12-03 · 小红书图文怎么去水印？静态图与实况片段配对解析的接入笔记](articles/2026-12-03.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
