@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-04 · 视频号混合视频与图集怎么排？一份客户端媒体列表设计 Changelog](articles/2026-12-04.md)
+- [2026-12-05 · 短视频去水印 API 接图集域名限制排查：以 B 站为例，顺手兼容抖音快手](articles/2026-12-05.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
