@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-05 · 短视频去水印 API 接图集域名限制排查：以 B 站为例，顺手兼容抖音快手](articles/2026-12-05.md)
+- [2026-12-06 · 用一张表理清：抖音/快手/TikTok 图片 URL 与图片对象的统一渲染思路](articles/2026-12-06.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
