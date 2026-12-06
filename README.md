@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-06 · 用一张表理清：抖音/快手/TikTok 图片 URL 与图片对象的统一渲染思路](articles/2026-12-06.md)
+- [2026-12-07 · 抖音快手去水印 API 怎么把图文和实况片段配对展示？以微博为例的问答实录](articles/2026-12-07.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
