@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-12 · 短视频去水印 API 更新：混合视频与图集场景下的客户端媒体列表设计（以视频号为例）](articles/2026-12-12.md)
+- [2026-12-13 · 用 Python 调抖音去水印 API 踩到域名限制？以 B 站图集为例的排错实录](articles/2026-12-13.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
