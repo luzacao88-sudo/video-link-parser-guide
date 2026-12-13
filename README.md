@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-13 · 用 Python 调抖音去水印 API 踩到域名限制？以 B 站图集为例的排错实录](articles/2026-12-13.md)
+- [2026-12-14 · 抖音快手去水印 API 图文解析：TikTok 图片 URL 与图片对象怎么统一渲染](articles/2026-12-14.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
