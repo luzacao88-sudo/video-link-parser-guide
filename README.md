@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-14 · 抖音快手去水印 API 图文解析：TikTok 图片 URL 与图片对象怎么统一渲染](articles/2026-12-14.md)
+- [2026-12-15 · 微博图集与实况片段怎么成对展示？聊聊短视频去水印 API 的图文解析](articles/2026-12-15.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
