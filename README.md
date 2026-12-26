@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-26 · 抖音快手去水印 API 怎么选？图片 URL 与图片对象统一渲染的三种做法对比](articles/2026-12-26.md)
+- [2026-12-27 · 小红书图文怎么配实况？用去水印 API 把静态图和 Live 片段一次拿全](articles/2026-12-27.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
