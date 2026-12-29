@@ -19,6 +19,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-29 · 抖音快手去水印 API 接小程序图集：B 站域名受限时怎么定位](articles/2026-12-29.md)
+- [2026-12-30 · 短视频去水印 API 图片字段怎么统一渲染：抖音、快手、TikTok 图集与实况图一次讲清](articles/2026-12-30.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
